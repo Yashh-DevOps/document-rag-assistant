@@ -92,7 +92,7 @@ with st.sidebar:
 
     uploaded_file = st.file_uploader(
         "Choose a file",
-        type=["pdf", "txt", "md", "docx"],
+        type=["pdf", "txt", "docx"],
     )
 
     # ---- Process document ----
