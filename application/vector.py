@@ -2,9 +2,10 @@ import os
 
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
+from config import DB_DIR
 
 
-DB_DIR = "rag-db"
+
 
 
 def create_vector_store(chunks):

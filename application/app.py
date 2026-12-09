@@ -13,6 +13,7 @@ from vector import create_vector_store, delete_vector_store
 from retrieval import create_retriever
 from prompt import create_prompt
 from rag import ask_question
+from config import DB_DIR
 
 
 load_dotenv()
@@ -50,8 +51,8 @@ if "confirm_clear" not in st.session_state:
 
 if (
     st.session_state.retriever is None
-    and os.path.exists("rag-db")
-    and os.listdir("rag-db")
+    and os.path.exists(DB_DIR)
+    and os.listdir(DB_DIR)
 ):
 
     embeddings = HuggingFaceEmbeddings(
@@ -59,7 +60,7 @@ if (
     )
 
     st.session_state.vector_store = Chroma(
-        persist_directory="rag-db",
+        persist_directory=DB_DIR,
         embedding_function=embeddings
     )
 

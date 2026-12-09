@@ -1,8 +1,9 @@
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
+from config import DB_DIR
 
 embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
-vector_store = Chroma(persist_directory="rag-db", embedding_function=embeddings)
+vector_store = Chroma(persist_directory=DB_DIR, embedding_function=embeddings)
 
 # Fetch everything currently stored (metadata + documents, no vectors needed)
 data = vector_store.get(include=["metadatas", "documents"])

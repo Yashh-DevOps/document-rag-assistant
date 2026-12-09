@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+rag-db/
+chroma_db/
+.env.*
+!.env.example
+*.pem
+*.key
