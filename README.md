@@ -5,7 +5,7 @@ A document-based **Retrieval-Augmented Generation (RAG)** application that enabl
 The application combines document loading, text chunking, embedding generation, vector storage, semantic retrieval, and large language model inference to provide relevant answers based on uploaded documents.
 
 # Live Demo 
-https://document-rag-assistant-v1.streamlit.app/
+[https://document-rag-assistant-v1.streamlit.app/](https://document-rag-assistant-v1.streamlit.app/)
 
 ## Features
 * Upload and process multiple document formats:
